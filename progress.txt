@@ -1,0 +1,18 @@
+## [2026-05-01] - Task 2: TypeScript 数据类型定义
+
+### What was done:
+- 创建 src/types/index.ts，定义了所有业务实体类型接口
+- DrugEntry（国谈药目录条目，含双通道标识、目录版本等）
+- InventoryRecord（药房库存台账，含库存状态、有效期、在途等）
+- PrescriptionRecord（处方明细，含处方类型、状态等）
+- DispenseRecord（发药记录，含取药状态等）
+- BreakpointResult（断点检测结果，含环节、类型、严重性、责任科室、建议动作）
+- ChainStep / ChainResult（链式串联类型）
+- BreakpointSummary / ResponsibilityMap（断点汇总与责任映射类型）
+
+### Testing:
+- tsc --noEmit src/types/index.ts 通过，无类型错误
+
+### Notes:
+- 类型定义覆盖了所有后续任务所需的业务实体
+- 使用 union type 约束枚举字段，确保类型安全
